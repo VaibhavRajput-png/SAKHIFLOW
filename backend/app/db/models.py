@@ -347,7 +347,7 @@ class Payout(Base):
     leader_fee_paise: Mapped[int] = mapped_column(BigInteger, nullable=False, default=0)
     total_member_payout_paise: Mapped[int] = mapped_column(BigInteger, nullable=False, default=0)
     retained_paise: Mapped[int] = mapped_column(BigInteger, nullable=False, default=0)
-    quorum_bps: Mapped[int] = mapped_column(Integer, nullable=False, default=6667)
+    quorum_bps: Mapped[int] = mapped_column(Integer, nullable=False, default=6666)
     objection_window_hours: Mapped[int] = mapped_column(Integer, nullable=False, default=24)
     voting_deadline_at: Mapped[datetime | None] = mapped_column(
         DateTime(timezone=True), nullable=True

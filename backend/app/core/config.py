@@ -41,7 +41,7 @@ class Settings(BaseSettings):
     whatsapp_verify_token: str = "dev-wa-verify-token"
     whatsapp_access_token: str = ""
 
-    default_quorum_bps: int = 6667
+    default_quorum_bps: int = 6666
     default_objection_window_hours: int = 24
     l2_consent_threshold_paise: int = 50000
     l3_consent_threshold_paise: int = 500000

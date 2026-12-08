@@ -1,0 +1,11 @@
+{
+  "default": {
+    "fields": {
+      "vendor": "Shree Cotton Mills",
+      "category": "materials",
+      "amount_paise": 285000,
+      "invoice_number": "BILL-2026-101"
+    },
+    "confidence": 0.92
+  }
+}

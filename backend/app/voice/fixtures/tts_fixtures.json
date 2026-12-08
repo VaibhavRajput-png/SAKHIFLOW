@@ -1,0 +1,10 @@
+{
+  "default": {
+    "audio_ref_prefix": "audio://fake-tts"
+  },
+  "templates": {
+    "progress_confirm": "Aapne {quantity} bag darj kiye hain. Sahi ke liye 1 dabayein.",
+    "payout_statement": "Aapka kul bhugtan {amount_rupees} rupaye hai. Manzoori ke liye 1, aapatti ke liye 2 dabayein.",
+    "assignment_offer": "Aapko {quantity} bag ka kaam mila hai. Sweekar karne ke liye 1 dabayein."
+  }
+}

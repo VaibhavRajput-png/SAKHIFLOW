@@ -1,0 +1,16 @@
+{
+  "default": {
+    "title": "500 Cotton Tote Bags",
+    "quantity": 500,
+    "unit_piece_rate_paise": 5000,
+    "deadline_days": 10,
+    "required_skill": "stitching"
+  },
+  "order_draft": {
+    "title": "500 Cotton Tote Bags",
+    "quantity": 500,
+    "unit_piece_rate_paise": 5000,
+    "deadline_days": 10,
+    "required_skill": "stitching"
+  }
+}

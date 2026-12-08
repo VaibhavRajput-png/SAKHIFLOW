@@ -1,0 +1,10 @@
+{
+  "default": {
+    "score": 0.91,
+    "verified": true
+  },
+  "audio://demo/mismatch.wav": {
+    "score": 0.38,
+    "verified": false
+  }
+}

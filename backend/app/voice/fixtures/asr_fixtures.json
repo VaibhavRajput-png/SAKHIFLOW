@@ -1,0 +1,19 @@
+{
+  "default": [
+    {"text": "maine aaj bees bag bana liye", "confidence": 0.94},
+    {"text": "maine aaj 20 bag bana liye", "confidence": 0.88}
+  ],
+  "audio://demo/progress_25.wav": [
+    {"text": "aaj pachees bag taiyar kiye", "confidence": 0.96},
+    {"text": "aaj 25 bag taiyar kiye", "confidence": 0.91}
+  ],
+  "audio://demo/progress_40.wav": [
+    {"text": "chaalis bag silai ho gaye", "confidence": 0.95}
+  ],
+  "audio://demo/vote_approve.wav": [
+    {"text": "haan manzoor hai ek dabaye", "confidence": 0.97}
+  ],
+  "audio://demo/ambiguous.wav": [
+    {"text": "kuch samajh nahi aaya", "confidence": 0.35}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "golden_default": {
+    "score": 0.93,
+    "matched_reference": "ref://golden/cotton_bag_v1.jpg",
+    "notes": "Stitch alignment and handle spacing match golden sample."
+  },
+  "defect_default": {
+    "defect_count": 0,
+    "defects": [],
+    "confidence": 0.94
+  },
+  "images://qa/defective_bag.jpg": {
+    "score": 0.62,
+    "matched_reference": "ref://golden/cotton_bag_v1.jpg",
+    "notes": "Loose seam near left handle.",
+    "defect_count": 2,
+    "defects": ["loose_seam", "uneven_hem"],
+    "confidence": 0.89
+  }
+}
