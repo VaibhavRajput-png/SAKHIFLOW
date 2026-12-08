@@ -1,0 +1,60 @@
+name: SakhiFlow CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  backend-ci:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: sakhiflow
+          POSTGRES_PASSWORD: sakhiflow
+          POSTGRES_DB: sakhiflow_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      DATABASE_URL: postgresql+psycopg://sakhiflow:sakhiflow@localhost:5432/sakhiflow_test
+      TEST_DATABASE_URL: postgresql+psycopg://sakhiflow:sakhiflow@localhost:5432/sakhiflow_test
+      MOCK_MODE: "true"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install uv and dependencies
+        run: |
+          pip install uv
+          cd backend
+          uv pip install --system -e ".[dev]"
+
+      - name: Run Ruff lint
+        run: |
+          cd backend
+          ruff check app tests
+
+      - name: Run Alembic migrations & seed smoke
+        run: |
+          cd backend
+          alembic upgrade head
+          python -m app.db.seed
+
+      - name: Run Pytest suite (unit, property, tamper, e2e journey)
+        run: |
+          cd backend
+          pytest -v
